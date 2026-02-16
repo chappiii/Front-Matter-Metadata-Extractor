@@ -47,9 +47,3 @@ This framework employs **locally hosted Ollama large language models (LLMs)** to
   ]
 }
 ```
-
-## License
-
-MIT License
-
-Copyright (c) 2026
